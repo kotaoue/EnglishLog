@@ -4,7 +4,7 @@ verify_ssl = true
 name = "pypi"
 
 [packages]
-google-genai = "==3.7.0"
+google-genai = "==3.9.0"
 
 [dev-packages]
 
