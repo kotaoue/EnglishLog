@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "26f07d78964bc5edb3d5c04e64caf8ab075309b48708eaa805c6fefcb88c7d32"
+            "sha256": "ed737a1fa0e5e5feaf5ddb4d68cdac3d176642cf533c1293e141e63938db1018"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -406,20 +406,20 @@
                 "requests"
             ],
             "hashes": [
-                "sha256:20de3285321a509e1497a5bc7e75f35f0bce0fe47f751345b1d2a929d79ea6f0",
-                "sha256:88963208be0f9c55f54dd7901cbad9c99665be28ef8876a943a8fbaa4e540a4c"
+                "sha256:726e51026e783101621746efabc8331ab2bf5551dd752e18f9f3af5f7e1a694f",
+                "sha256:c42e7b4d62e15881fd41c222faa23b282c50b49814402c06f1dbe19619505606"
             ],
             "markers": "python_version >= '3.10'",
-            "version": "==2.63.3"
+            "version": "==2.63.6"
         },
         "google-genai": {
             "hashes": [
-                "sha256:8f445472589610ee47dbb59f8dc27b43a5dcb14940053f3d393662c8f2d0ea09",
-                "sha256:a376900506b6482b25ef9c30b83106c3bdb89bdeaea27f580af635b310df4319"
+                "sha256:959cf5e51d1efd1546d689b764a59a01149ce64264bbfc08289de05035e48b44",
+                "sha256:d5366ff26f7849b3c3eaa65b3f2bc9ae8c0c81fee23ed4c1d1dc9e3e5cb9fae9"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.11'",
-            "version": "==3.7.0"
+            "version": "==3.9.0"
         },
         "h11": {
             "hashes": [
@@ -463,11 +463,11 @@
         },
         "idna": {
             "hashes": [
-                "sha256:13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb",
-                "sha256:387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7"
+                "sha256:136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed",
+                "sha256:31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4"
             ],
             "markers": "python_version >= '3.10'",
-            "version": "==3.21"
+            "version": "==3.22"
         },
         "pyasn1": {
             "hashes": [
