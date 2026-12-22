@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "ed737a1fa0e5e5feaf5ddb4d68cdac3d176642cf533c1293e141e63938db1018"
+            "sha256": "666af52e9d2276231c18b55284a7e8e3d874b5784a4b34c93d64a3b991dfa23d"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -406,20 +406,20 @@
                 "requests"
             ],
             "hashes": [
-                "sha256:726e51026e783101621746efabc8331ab2bf5551dd752e18f9f3af5f7e1a694f",
-                "sha256:c42e7b4d62e15881fd41c222faa23b282c50b49814402c06f1dbe19619505606"
+                "sha256:98b2b03bdd951e643512e34d3da528c1a7af85d4d2fead61512c3f5a89a3b944",
+                "sha256:f16b9bebc3ce358cbc1196d2ce052c8aad0742a0ab869ec07f85de586abb6058"
             ],
             "markers": "python_version >= '3.10'",
-            "version": "==2.63.6"
+            "version": "==2.63.7"
         },
         "google-genai": {
             "hashes": [
-                "sha256:959cf5e51d1efd1546d689b764a59a01149ce64264bbfc08289de05035e48b44",
-                "sha256:d5366ff26f7849b3c3eaa65b3f2bc9ae8c0c81fee23ed4c1d1dc9e3e5cb9fae9"
+                "sha256:5e4568139b26829212b5925462a3d3d17d76f68958289b44575a9c80fb01103c",
+                "sha256:e233c0abebb06674a3f6f93ba1c98c6886f98b515e68b254a3f5a7d71962dd78"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.11'",
-            "version": "==3.9.0"
+            "version": "==3.12.0"
         },
         "h11": {
             "hashes": [
@@ -697,11 +697,11 @@
         },
         "urllib3": {
             "hashes": [
-                "sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
-                "sha256:63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63"
+                "sha256:12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435",
+                "sha256:e7d3300530d62cdca7358781619e2d9ec169098e948ec0a2c5bef45b652f6b95"
             ],
             "markers": "python_version >= '3.10'",
-            "version": "==2.8.0"
+            "version": "==2.8.1"
         },
         "websockets": {
             "hashes": [
